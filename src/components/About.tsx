@@ -5,7 +5,7 @@ import Reveal, { CountUp, SectionTag } from "./Reveal";
 export default function About() {
   const content = useContent();
   return (
-    <section id="about" className="relative scroll-mt-20 bg-paper py-24 lg:py-32">
+    <section id="about" className="relative scroll-mt-28 bg-paper py-24 lg:py-32">
       <div className="relative mx-auto grid max-w-7xl gap-16 px-5 sm:px-8 lg:grid-cols-[0.92fr_1.08fr] lg:gap-20">
         {/* ── Sticky narrative column ── */}
         <div className="self-start lg:sticky lg:top-28">

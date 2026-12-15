@@ -13,7 +13,7 @@ export default function Fleet({
   const content = useContent();
   const { business } = content;
   return (
-    <section id="fleet" className="relative scroll-mt-20 bg-paper py-24 lg:py-32">
+    <section id="fleet" className="relative scroll-mt-28 bg-paper py-24 lg:py-32">
       <div className="mx-auto max-w-7xl px-5 sm:px-8">
         <div className="grid gap-8 lg:grid-cols-[1.1fr_0.9fr] lg:items-end">
           <div>

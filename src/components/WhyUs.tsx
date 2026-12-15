@@ -7,7 +7,7 @@ export default function WhyUs() {
   const content = useContent();
   const { business } = content;
   return (
-    <section id="why" className="relative scroll-mt-20 overflow-hidden bg-white py-24 lg:py-32">
+    <section id="why" className="relative scroll-mt-28 overflow-hidden bg-white py-24 lg:py-32">
       <div className="relative mx-auto grid max-w-7xl gap-16 px-5 sm:px-8 lg:grid-cols-[0.9fr_1.1fr] lg:gap-20">
         {/* sticky promise column */}
         <div className="self-start lg:sticky lg:top-28">

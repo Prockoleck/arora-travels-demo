@@ -14,7 +14,7 @@ export default function Welcome() {
   ];
 
   return (
-    <section id="welcome" className="relative scroll-mt-20 overflow-hidden bg-white py-16 sm:py-20 lg:py-24">
+    <section id="welcome" className="relative scroll-mt-28 overflow-hidden bg-white pb-4 pt-16 sm:pt-20 lg:pb-5 lg:pt-24">
       <div className="mx-auto grid max-w-7xl gap-10 px-5 sm:px-8 lg:grid-cols-[0.85fr_1.15fr] lg:items-start lg:gap-16">
         <Reveal>
           <SectionTag>Namaste · Sat Sri Akal</SectionTag>

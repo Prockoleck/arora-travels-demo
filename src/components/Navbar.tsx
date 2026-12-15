@@ -4,17 +4,17 @@ import { Menu, Phone, X } from "lucide-react";
 import { NAV_LINKS } from "../data";
 import { telHref, useContent } from "../lib/content";
 
-/* Brand logo: official Arora Travels artwork, strengthened for the header */
+/* Brand logo: transparent vector artwork, sized bold for the header */
 export function Logo() {
   const { logo } = useContent();
   return (
-    <a href="#home" className="group flex items-center" aria-label="Arora Travels — home">
+    <a href="#home" className="group flex shrink-0 items-center" aria-label="Arora Travels — home">
       <img
         src={logo.src}
         alt="Arora Travels"
         width={428}
         height={118}
-        className="h-11 w-auto [filter:contrast(1.16)_saturate(1.06)] md:h-14"
+        className="h-14 w-auto md:h-20"
       />
     </a>
   );

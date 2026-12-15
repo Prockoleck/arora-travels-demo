@@ -91,7 +91,7 @@ export function defaultContent(): SiteContent {
     business: { ...BUSINESS, phones: BUSINESS.phones.map((p) => ({ ...p })) },
     hero: {
       line1: "Premium car rental",
-      line2: "& taxi services in",
+      line2: "& Taxi services in",
       accent: "Amritsar",
       badge: "SINCE ’97",
       subA: "Not just a car — a",
@@ -102,23 +102,28 @@ export function defaultContent(): SiteContent {
       slides: [
         {
           src: "/dest/golden-temple.jpg",
-          alt: "The Golden Temple (Harmandir Sahib) glowing at dusk, reflected in the sarovar",
-          caption: "Harmandir Sahib · Amritsar at dusk",
-        },
-        {
-          src: "/dest/wagah.jpg",
-          alt: "The India gate at the Attari-Wagah border with the tricolour flying over a packed stadium",
-          caption: "Attari–Wagah Border · retreat ceremony",
+          alt: "A pilgrim in a yellow shawl sitting before the Golden Temple across the sarovar",
+          caption: "Harmandir Sahib · across the sarovar",
         },
         {
           src: "/dest/jallianwala-bagh.jpg",
-          alt: "The Jallianwala Bagh memorial wall and bronze statue in Amritsar",
-          caption: "Jallianwala Bagh · a quiet memorial",
+          alt: "The brick memorial wall with arches and the flame tower at Jallianwala Bagh, Amritsar",
+          caption: "Jallianwala Bagh · the memorial wall",
         },
         {
-          src: "/dest/durgiana-temple.jpg",
-          alt: "Golden domes of Durgiana Temple seen from the marble bridge over its sarovar",
-          caption: "Durgiana Temple · the lake temple",
+          src: "/dest/mustard-field.jpg",
+          alt: "A Punjab farmer carrying a hoe through a bright yellow mustard field in full bloom",
+          caption: "Mustard fields · Punjab countryside",
+        },
+        {
+          src: "/dest/wagah-border-flag.jpg",
+          alt: "Indian Army soldiers holding the tricolour aloft at the Wagah Border ceremony",
+          caption: "Wagah Border",
+        },
+        {
+          src: "/dest/punjab.jpg",
+          alt: "A colourful turban illustration above the pink Punjab wordmark",
+          caption: "Punjab · land of five rivers",
         },
       ],
       slideSeconds: 7,
@@ -151,7 +156,7 @@ export function defaultContent(): SiteContent {
       imgAlt: "An Arora Travels chauffeur in uniform beside a sedan",
       caption: "Our chauffeurs · verified & uniformed",
     },
-    logo: { src: "/logo.jpg" },
+    logo: { src: "/logo.svg" },
     stats: STATS.map((s) => ({ ...s })),
     sights: SIGHTS.map((s) => ({ ...s })),
     services: SERVICES.map((s) => ({
@@ -167,7 +172,7 @@ export function defaultContent(): SiteContent {
     timeline: TIMELINE.map((t) => ({ ...t })),
     testimonials: TESTIMONIALS.map((t) => ({ quote: t.quote, name: t.name, role: t.role })),
     photoCredit:
-      "Wikimedia Commons — Golden Temple & Jallianwala Bagh © Bernard Gagnon (CC BY-SA) · Durgiana Temple © Jaiprakashsingh (CC BY-SA) · Partition Museum © shankar s. (CC BY 2.0) · Gobindgarh Fort © Gobindgarh Fort (CC BY-SA 4.0) · Ram Bagh © Harvinder Chandigarh (CC BY-SA 4.0) · Wagah Border © Tamjeed Ahmed (CC BY-SA)",
+      "Wikimedia Commons — Durgiana Temple © Jaiprakashsingh (CC BY-SA) · Partition Museum © shankar s. (CC BY 2.0) · Gobindgarh Fort © Gobindgarh Fort (CC BY-SA 4.0) · Ram Bagh © Harvinder Chandigarh (CC BY-SA 4.0) · Wagah Border © Tamjeed Ahmed (CC BY-SA)",
   };
 }
 
@@ -196,6 +201,12 @@ export function mergeContent(saved: unknown): SiteContent {
   const biz = out.business as unknown as SiteContent["business"];
   if (!Array.isArray(biz.phones) || biz.phones.length === 0) {
     biz.phones = d.business.phones;
+  }
+
+  /* Upgrade the legacy raster logo (white-boxed JPG) to the transparent vector */
+  const logo = out.logo as { src?: unknown };
+  if (typeof logo.src !== "string" || !logo.src.trim() || logo.src === "/logo.jpg") {
+    logo.src = d.logo.src;
   }
 
   /* Migrate a pre-slideshow snapshot: the saved hero image becomes slide 1 */

@@ -93,7 +93,7 @@ export default function Contact({
   };
 
   return (
-    <section id="contact" className="relative scroll-mt-20 overflow-hidden bg-white py-24 lg:py-32">
+    <section id="contact" className="relative scroll-mt-28 overflow-hidden bg-white pb-24 pt-4 lg:pb-32 lg:pt-5">
       <div className="relative mx-auto flex max-w-7xl flex-col px-5 sm:px-8">
         <div className="order-1 grid gap-8 lg:grid-cols-[1.1fr_0.9fr] lg:items-end">
           <div>
@@ -296,7 +296,7 @@ export default function Contact({
                     <input
                       id="c-name"
                       className={`${inputCls} ${errors.name ? "border-red-500" : ""}`}
-                      placeholder="e.g. Harpreet Singh"
+                      placeholder="e.g. Chitraksh Arora"
                       value={booking.name}
                       onChange={(e) => patch({ name: e.target.value })}
                     />
@@ -310,7 +310,7 @@ export default function Contact({
                       id="c-phone"
                       type="tel"
                       className={`${inputCls} ${errors.phone ? "border-red-500" : ""}`}
-                      placeholder="e.g. 98155 00000"
+                      placeholder="e.g. 94783 11111"
                       value={booking.phone}
                       onChange={(e) => patch({ phone: e.target.value })}
                     />

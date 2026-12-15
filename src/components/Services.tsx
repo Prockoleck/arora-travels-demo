@@ -6,7 +6,7 @@ import Reveal, { SectionTag } from "./Reveal";
 export default function Services({ goBook }: { goBook: () => void }) {
   const content = useContent();
   return (
-    <section id="services" className="relative scroll-mt-20 overflow-hidden bg-white py-24 lg:py-32">
+    <section id="services" className="relative scroll-mt-28 overflow-hidden bg-white py-24 lg:py-32">
       <div className="relative mx-auto max-w-7xl px-5 sm:px-8">
         {/* header */}
         <div className="grid gap-8 lg:grid-cols-[1.2fr_0.8fr] lg:items-end">

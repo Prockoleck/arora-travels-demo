@@ -22,7 +22,7 @@ export const BUSINESS = {
     { display: "+91 99144 04090", tel: "tel:+919914404090" },
     { display: "+91 99150 70856", tel: "tel:+919915070856" },
     { display: "+91 98143 70856", tel: "tel:+919814370856" },
-    { display: "0183-2531720", tel: "tel:+01832531720" },
+    { display: "0183-2222222", tel: "tel:+01832222222" },
   ],
   email: "aroraishu@icloud.com",
   /* Every address here receives a copy of each website booking.
@@ -120,15 +120,15 @@ export const SIGHTS: Sight[] = [
     title: "Golden Temple",
     kicker: "Harmandir Sahib",
     text: "The city's golden heart. Go at first light for the quietest darshan, or after dark when the sarovar turns to glass.",
-    img: "/dest/golden-temple.jpg",
-    imgAlt: "The Golden Temple glowing at dusk, reflected in the sarovar",
+    img: "/dest/golden-temple-wide.jpg",
+    imgAlt: "A pilgrim in a yellow shawl sitting beside the sarovar before the Golden Temple",
   },
   {
     title: "Jallianwala Bagh",
     kicker: "Remembrance",
     text: "A walled memorial garden a short walk from the Golden Temple — restrained, moving, and deeply part of Amritsar.",
-    img: "/dest/jallianwala-bagh.jpg",
-    imgAlt: "The Jallianwala Bagh memorial wall and bronze statue in Amritsar",
+    img: "/dest/jallianwala-bagh-wide.jpg",
+    imgAlt: "The brick memorial wall with arches and the flame tower at Jallianwala Bagh",
   },
   {
     title: "Partition Museum",

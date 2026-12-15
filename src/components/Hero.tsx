@@ -130,7 +130,7 @@ export default function Hero({ goBook }: { goBook: () => void }) {
             <div className="pointer-events-none absolute inset-x-0 bottom-0 z-[2] h-2/5 bg-gradient-to-t from-navy/80 via-navy/25 to-transparent" />
 
             {active?.caption && (
-              <figcaption className="absolute bottom-4 left-4 right-24 z-10 rounded-md bg-white/95 px-3 py-2 font-mono text-[9px] font-semibold uppercase tracking-[0.22em] text-navy shadow-sm sm:right-28">
+              <figcaption className="absolute bottom-4 left-4 right-36 z-10 rounded-md bg-white/95 px-3 py-2 font-mono text-[9px] font-semibold uppercase tracking-[0.22em] text-navy shadow-sm">
                 <motion.span
                   key={index}
                   initial={{ opacity: 0 }}
