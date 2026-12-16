@@ -21,6 +21,14 @@ function MaskedLine({ children, delay }: { children: ReactNode; delay: number })
   );
 }
 
+/* Decorative vector sticker pinned to a slide's top-right corner, keyed by slide src */
+const slideStickers: Record<string, { src: string; className: string }> = {
+  "/dest/mustard-field.jpg": {
+    src: "/dest/punjab.svg",
+    className: "right-[4.8%] top-[3.6%] w-[37%]",
+  },
+};
+
 /* Solid-navy hero with a framed Amritsar slideshow beside the copy — the
    landmarks stand on their own instead of sitting behind the text. */
 export default function Hero({ goBook }: { goBook: () => void }) {
@@ -43,6 +51,7 @@ export default function Hero({ goBook }: { goBook: () => void }) {
   }, [slides.length, seconds]);
 
   const active = slides[Math.min(index, slides.length - 1)];
+  const sticker = active ? slideStickers[active.src] : undefined;
 
   return (
     <section id="home" className="relative flex min-h-screen items-center overflow-hidden bg-navy">
@@ -125,6 +134,17 @@ export default function Hero({ goBook }: { goBook: () => void }) {
                 />
               </div>
             ))}
+
+            {sticker && (
+              <img
+                key={`sticker-${index}`}
+                src={sticker.src}
+                alt=""
+                aria-hidden="true"
+                loading="lazy"
+                className={`pointer-events-none absolute z-[3] select-none ${sticker.className}`}
+              />
+            )}
 
             {/* readability gradient for the caption */}
             <div className="pointer-events-none absolute inset-x-0 bottom-0 z-[2] h-2/5 bg-gradient-to-t from-navy/80 via-navy/25 to-transparent" />

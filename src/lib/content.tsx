@@ -120,11 +120,6 @@ export function defaultContent(): SiteContent {
           alt: "Indian Army soldiers holding the tricolour aloft at the Wagah Border ceremony",
           caption: "Wagah Border",
         },
-        {
-          src: "/dest/punjab.jpg",
-          alt: "A colourful turban illustration above the pink Punjab wordmark",
-          caption: "Punjab · land of five rivers",
-        },
       ],
       slideSeconds: 7,
     },
